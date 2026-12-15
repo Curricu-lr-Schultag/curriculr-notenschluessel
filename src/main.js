@@ -64,7 +64,7 @@ function renderHeader(container, onHelp) {
   const hasOverview = /^https?:$/.test(protocol) && pathname.startsWith('/curriculr-notenschluessel/');
   const overview = hasOverview
     ? h('a', { class: 'cl-button cl-button--quiet app-overview', href: '../curriculr-federmaeppchen/' },
-      icon('arrowLeft'), 'Federmäppchen')
+      icon('arrowLeft'), 'Übersicht')
     : null;
   container.append(
     h('img', { src: logoLightUrl, alt: 'Curricu:lr', class: 'app-logo app-logo--light', width: 154, height: 28 }),
