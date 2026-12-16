@@ -53,9 +53,9 @@ function renderHeader(container, onHelp) {
   help.addEventListener('click', onHelp);
   toggle.addEventListener('click', () => store.set({ theme: isDark(store.get()) ? 'light' : 'dark' }));
   const sync = () => {
-    const to = isDark(store.get()) ? 'Hellmodus' : 'Dunkelmodus';
+    const to = isDark(store.get()) ? 'Hell' : 'Dunkel';
     toggle.replaceChildren(icon(isDark(store.get()) ? 'sun' : 'moon'), to);
-    toggle.title = `${to} einschalten`;
+    toggle.title = `${to}modus einschalten`;
   };
   store.subscribe(sync);
   dark.addEventListener('change', sync);
@@ -64,7 +64,7 @@ function renderHeader(container, onHelp) {
   const hasOverview = /^https?:$/.test(protocol) && pathname.startsWith('/curriculr-notenschluessel/');
   const overview = hasOverview
     ? h('a', { class: 'cl-button cl-button--quiet app-overview', href: '../curriculr-federmaeppchen/' },
-      icon('arrowLeft'), 'Übersicht')
+      icon('layoutGrid'), 'Übersicht')
     : null;
   container.append(
     h('img', { src: logoLightUrl, alt: 'Curricu:lr', class: 'app-logo app-logo--light', width: 154, height: 28 }),
