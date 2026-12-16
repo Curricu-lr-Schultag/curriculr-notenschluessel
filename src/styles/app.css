@@ -156,6 +156,7 @@ circle.cl-chart__bar--deficit { stroke-dasharray: none; }
 /* Family button text is fixed white; in dark mode the danger fill is light, so use the token that flips. */
 .cl-button--danger { color: var(--cl-on-primary); }
 .cl-header { flex-wrap: wrap; }
+.cl-header__actions { flex-wrap: wrap; justify-content: flex-end; }
 
 /* Reiter Korrektur */
 .app-inline[hidden] { display: none; }
